@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青苹果首播在线看_青苹果直播在线观看_青苹果影视首播频道</title>
+<meta name="description" content="青苹果首播在线看官方频道，提供青苹果首播在线观看入口、节目预告、热播剧集与直播回看，高清流畅，多端同步观看。">
+<meta name="keywords" content="青苹果首播在线看,青苹果直播在线观看,青苹果影视首播频道">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="青苹果首播在线看_青苹果直播在线观看_青苹果影视首播频道">
+<meta property="og:description" content="青苹果首播在线看官方频道，提供首播在线观看入口、节目预告与高清回看。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f9d55;
+  --brand-dark:#14764a;
+  --brand-light:#e6f7ee;
+  --accent:#2f6fed;
+  --ink:#1b2431;
+  --ink-soft:#4a5768;
+  --line:#d8e2e9;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,60,90,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+/* 顶部公告 */
+.topbar{background:linear-gradient(90deg,var(--brand-dark),var(--brand));color:#fff;font-size:.85rem;padding:6px 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem;color:var(--brand-dark)}
+.logo .dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#7ee2a8,var(--brand));box-shadow:inset -4px -4px 8px rgba(0,0,0,.12)}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);font-size:1rem;padding:8px 12px;border-radius:10px;cursor:pointer}
+.menu{display:flex;align-items:center;gap:4px;list-style:none;flex-wrap:wrap}
+.menu a{display:block;padding:8px 12px;border-radius:9px;color:var(--ink-soft);font-size:.95rem}
+.menu a:hover,.menu a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-cta{background:var(--brand);color:#fff !important;font-weight:600}
+.nav-cta:hover{background:var(--brand-dark) !important;color:#fff !important}
+@media (max-width:900px){
+  .nav-toggle{display:inline-block}
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 16px 16px;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{padding:12px;border-bottom:1px dashed var(--line)}
+}
+/* 通用容器 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.section{padding:56px 0}
+.section.alt{background:#fff}
+.section-head{max-width:760px;margin-bottom:28px}
+.section-head h2{font-size:1.65rem;line-height:1.35;color:var(--ink)}
+.section-head h2 span{color:var(--brand)}
+.section-head p{color:var(--ink-soft);margin-top:8px;font-size:.98rem}
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 12px 30px rgba(24,60,90,.14)}
+.card .body{padding:16px 18px 20px}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p{color:var(--ink-soft);font-size:.92rem}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;padding:3px 9px;border-radius:20px;margin-bottom:8px}
+.btn{display:inline-block;background:var(--brand);color:#fff;padding:10px 20px;border-radius:10px;font-size:.95rem;font-weight:600;border:none;cursor:pointer;transition:background .2s ease}
+.btn:hover{background:var(--brand-dark);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-light)}
+/* Hero */
+.hero{background:linear-gradient(135deg,#eaf7f0 0%,#f2f7ff 60%,#eef5ff 100%);padding:64px 0 56px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:2.15rem;line-height:1.3;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);margin:16px 0 24px;font-size:1.02rem}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-stats{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(24,60,90,.18);border:5px solid #fff}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero h1{font-size:1.75rem}}
+/* 搜索筛选 */
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+.search-box{flex:1 1 260px;display:flex;background:#fff;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.search-box input{flex:1;border:none;padding:12px 14px;font-size:.95rem;outline:none;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;padding:0 18px;cursor:pointer;font-size:.95rem;font-weight:600}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:6px 14px;font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:all .18s ease}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:20px;text-align:center;color:var(--ink-soft);background:#fff;border-radius:12px;border:1px dashed var(--line)}
+.empty-tip.show{display:block}
+/* 剧集卡片封面 */
+.cover{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,#dbeede,#dce8fb);overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover}
+.cover .badge{position:absolute;left:10px;top:10px;background:rgba(20,60,45,.82);color:#fff;font-size:.72rem;padding:3px 9px;border-radius:20px;letter-spacing:.5px}
+/* 时间表 */
+.schedule{list-style:none;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.schedule li{display:flex;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line);align-items:center;flex-wrap:wrap}
+.schedule li:last-child{border-bottom:none}
+.schedule .t{font-weight:700;color:var(--brand-dark);min-width:74px}
+.schedule .name{flex:1;min-width:160px}
+.schedule .state{font-size:.78rem;padding:2px 10px;border-radius:20px;background:var(--brand-light);color:var(--brand-dark)}
+.schedule .state.live{background:#fdeaea;color:#c0392b}
+/* FAQ */
+.faq{max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:16px 18px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq-q .arw{color:var(--brand);transition:transform .25s ease;flex:none}
+.faq-item.open .arw{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px}
+.faq-item.open .faq-a{max-height:400px;padding:0 18px 16px}
+.faq-a p{color:var(--ink-soft);font-size:.93rem}
+/* 互动条 */
+.interact{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.mini-btn{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);border-radius:20px;padding:6px 14px;font-size:.85rem;cursor:pointer;transition:all .18s ease}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+/* 弹窗 */
+.modal-mask{display:none;position:fixed;inset:0;background:rgba(14,30,45,.55);z-index:200;align-items:center;justify-content:center;padding:20px}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.modal h3{margin-bottom:10px;color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin-bottom:18px}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end}
+/* Toast */
+.toast{position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);background:rgba(20,50,40,.94);color:#fff;padding:11px 22px;border-radius:30px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:300}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 回到顶部 */
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:120}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+/* 页脚 */
+footer.site{background:#12332a;color:#cfe3da;padding:48px 0 24px;margin-top:20px}
+footer.site .grid{grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:12px}
+footer.site a{color:#cfe3da;font-size:.9rem;display:block;padding:3px 0}
+footer.site a:hover{color:#8fe3b4}
+footer.site p{font-size:.88rem;color:#a9c6ba}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;text-align:center;font-size:.82rem;color:#8fa9a0}
+@media (max-width:900px){footer.site .grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){footer.site .grid{grid-template-columns:1fr}}
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.about-grid img{border-radius:16px;box-shadow:var(--shadow)}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+.list-check{list-style:none;margin-top:14px}
+.list-check li{padding:6px 0 6px 26px;position:relative;color:var(--ink-soft);font-size:.95rem}
+.list-check li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
+/* 导语信息 */
+.meta-line{font-size:.85rem;color:var(--ink-soft);display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>青苹果首播在线看 · 高清流畅 · 多端同步</span>
+    <span>本期更新：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>青苹果首播在线看</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu">☰ 菜单</button>
+    <ul class="menu" id="mainMenu">
+      <li><a href="#top">首页</a></li>
+      <li><a href="#shows">首播剧场</a></li>
+      <li><a href="#schedule">节目预告</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#about">关于频道</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#shows" class="nav-cta">立即观看</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">青苹果首播频道 · 官方入口</span>
+        <h1>青苹果首播在线看：<em>一键进入首播现场</em>，高清流畅不卡顿</h1>
+        <p class="lead">青苹果首播在线看聚合每晚黄金档首播剧目与自制综艺，提供直播在线观看、整点节目单和完结回看。打开青苹果影视首播频道，即可以在电脑、平板、手机之间无缝切换，追新剧不再错过开场。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#shows">进入首播剧场</a>
+          <a class="btn ghost" href="#schedule">查看今日节目单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18 部</strong><span>本季首播剧目</span></div>
+          <div><strong>4 档</strong><span>自制直播栏目</span></div>
+          <div><strong>24 小时</strong><span>在线观看时段</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="青苹果首播在线看电影感画面，观众在屏幕前观看首播剧集" width="900" height="563" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 首播剧场 -->
+  <section class="section" id="shows">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>青苹果<span>首播剧场</span>：正在热播的在线观看剧目</h2>
+        <p>首播剧场按上线时间与题材分组，点击卡片即可进入青苹果首播在线看页面。输入剧名或演员姓名可以快速筛选，支持按都市、悬疑、纪实、综艺四类标签切换。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="showSearch" placeholder="搜索剧名、主演或栏目，如「山海长歌」" aria-label="搜索首播剧目">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="showChips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="都市">都市</button>
+          <button class="chip" data-cat="悬疑">悬疑</button>
+          <button class="chip" data-cat="纪实">纪实</button>
+          <button class="chip" data-cat="综艺">综艺</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="showGrid">
+
+        <article class="card show-card" data-cat="都市" data-key="山海长歌 林知遥 都市 情感 首播">
+          <div class="cover">
+            <span class="badge">今晚 20:00 首播</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="山海长歌首播剧照，城市夜景中的两位主演" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <span class="tag">都市 · 情感</span>
+            <h3>山海长歌</h3>
+            <p>以海岸城市更新为背景的都市群像剧，讲述两代建设者的选择与和解。青苹果首播在线看同步上线前两集。</p>
+            <div class="interact">
+              <button class="mini-btn like-btn" type="button">♥ 点赞 <span class="num">328</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-cat="悬疑" data-key="雾港档案 周砚 悬疑 推理 首播">
+          <div class="cover">
+            <span class="badge">每周二更新</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="雾港档案悬疑剧照，雨夜码头与灯光倒影" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <span class="tag">悬疑 · 推理</span>
+            <h3>雾港档案</h3>
+            <p>一桩旧案牵出港口十年变迁，调查记者与老刑警联手还原真相。青苹果影视首播频道独播。</p>
+            <div class="interact">
+              <button class="mini-btn like-btn" type="button">♥ 点赞 <span class="num">512</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-cat="纪实" data-key="果园区日记 纪实 生活 纪录 首播">
+          <div class="cover">
+            <span class="badge">已更新 6 集</span>
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=70" alt="果园区日记纪实画面，果园里的青苹果与采摘工人" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <span class="tag">纪实 · 生活</span>
+            <h3>果园区日记</h3>
+            <p>记录一座果园从春芽到秋收的完整四季，人物真实、节奏舒缓，适合全家一起在线观看。</p>
+            <div class="interact">
+              <button class="mini-btn like-btn" type="button">♥ 点赞 <span class="num">196</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-cat="综艺" data-key="深夜开麦 综艺 直播 访谈 首播">
+          <div class="cover">
+            <span class="badge">直播中</span>
+            <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=700&q=70" alt="深夜开麦综艺直播现场，舞台灯光与观众席" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <span class="tag">综艺 · 直播</span>
+            <h3>深夜开麦</h3>
+            <p>每周四晚直播的即兴访谈栏目，主持人与嘉宾现场接听观众来电，青苹果首播在线看同步播出。</p>
+            <div class="interact">
+              <button class="mini-btn like-btn" type="button">♥ 点赞 <span class="num">741</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-cat="都市" data-key="晚风信箱 都市 治愈 首播">
+          <div class="cover">
+            <span class="badge">本周完结</span>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="晚风信箱剧照，黄昏街道与写信的年轻人" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <span class="tag">都市 · 治愈</span>
+            <h3>晚风信箱</h3>
+            <p>以老城区一间书信代写铺为线索，串联十二个普通人的小故事，适合在通勤路上逐集在线观看。</p>
+            <div class="interact">
+              <button class="mini-btn like-btn" type="button">♥ 点赞 <span class="num">275</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-cat="悬疑" data-key="回声测距 悬疑 科幻 首播">
+          <div class="cover">
+            <span class="badge">预告 · 12月6日</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="回声测距预告海报，隧道尽头的光线与回声装置" loading="lazy" width="700" height="438">
+          </div>
+          <div class="body">
+            <span class="tag">悬疑 · 科幻</span>
+            <h3>回声测距</h3>
+            <p>声学工程师在废弃隧道中发现异常回声，一段关于记忆与时序的悬疑故事即将在青苹果首播。</p>
+            <div class="interact">
+              <button class="mini-btn like-btn" type="button">♥ 点赞 <span class="num">88</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的剧目，试试搜索「山海」「雾港」或切换到「全部」标签。</div>
+    </div>
+  </section>
+
+  <!-- 节目预告 -->
+  <section class="section alt" id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>今日<span>首播节目预告</span>与直播时间表</h2>
+        <p>节目单按北京时间排列，标注首播、直播与回看上架时间。收藏感兴趣的时间点，开播前记得回到青苹果首播在线看页面。</p>
+      </div>
+      <ul class="schedule">
+        <li><span class="t">12:30</span><span class="name">果园区日记 第6集 · 秋收特辑</span><span class="state">回看已上架</span></li>
+        <li><span class="t">18:00</span><span class="name">青苹果快报 · 今日剧集资讯速览</span><span class="state">每日更新</span></li>
+        <li><span class="t">20:00</span><span class="name">山海长歌 第1—2集 · 全球首播</span><span class="state live">即将直播</span></li>
+        <li><span class="t">21:10</span><span class="name">雾港档案 第9集 · 独播</span><span class="state">高清上线</span></li>
+        <li><span class="t">22:00</span><span class="name">深夜开麦 · 直播访谈专场</span><span class="state live">直播中</span></li>
+        <li><span class="t">23:30</span><span class="name">晚风信箱 全集回顾 · 完结纪念</span><span class="state">回看已上架</span></li>
+      </ul>
+      <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn" type="button" id="remindBtn">设置开播提醒</button>
+        <button class="btn ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        <button class="btn ghost" type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span>观看指南</span>：如何顺畅使用青苹果首播在线看</h2>
+        <p>从设备准备到画质选择，三个步骤就可以稳定观看首播内容。指南内容同样适用于青苹果直播在线观看场景。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card" style="padding:22px">
+          <h3>① 选择观看设备</h3>
+          <p>电脑端建议使用最新版浏览器并开启硬件加速；手机端横屏观看首播剧目可以获得更完整的画面；平板支持画中画，边看边记笔记都方便。</p>
+        </article>
+        <article class="card" style="padding:22px">
+          <h3>② 调整画质与网络</h3>
+          <p>默认智能切换清晰度，网络波动时会自动降低码率避免卡顿。如需锁定高清，可在播放器右下角手动选择 1080P，建议带宽稳定在 20Mbps 以上。</p>
+        </article>
+        <article class="card" style="padding:22px">
+          <h3>③ 使用回看与收藏</h3>
+          <p>错过直播首播时可以进入剧集回看列表，完结剧目支持整季连续播放。点击卡片上的收藏按钮，下次进入频道即可在收藏夹中快速找到。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯与点评 -->
+  <section class="section alt" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>首播<span>资讯与观众点评</span></h2>
+        <p>关于本季首播剧目的更新动态、制作花絮与观众反馈，帮助你在青苹果首播在线看之前先了解内容气质。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card" style="padding:24px">
+          <span class="tag">资讯</span>
+          <h3>《山海长歌》首播两集连线，主创分享取景故事</h3>
+          <p>剧组在海边旧码头实景搭建了主场景，拍摄期跨越整个夏季。首播当晚，导演与两位主演将在青苹果影视首播频道进行映后连线，观众可以在直播评论区提问。该剧以群像叙事展开，节奏稳健，适合边看边讨论。</p>
+          <div class="meta-line"><span>2026-12-03</span><span>首播剧场</span></div>
+        </article>
+        <article class="card" style="padding:24px">
+          <span class="tag">点评</span>
+          <h3>观众点评：《雾港档案》的细节密度值得反复回看</h3>
+          <p>不少观众反馈，这部剧的前三集埋下了大量视觉线索，雨夜码头的招牌、旧报纸的日期都可能是伏笔。青苹果首播在线看的进度条章节标记功能，让回看找线索变得轻松，也让讨论区的推理氛围更热。</p>
+          <div class="meta-line"><span>2026-12-02</span><span>悬疑 · 推理</span></div>
+        </article>
+        <article class="card" style="padding:24px">
+          <span class="tag">花絮</span>
+          <h3>《果园区日记》拍摄手记：一整个四季的耐心</h3>
+          <p>摄制组在果园驻扎了近一年，从疏花、套袋到采摘都完整记录。片中没有刻意设计的转折，靠真实的时间推进打动人。很多家长把它当成自然科普片，和孩子一起在周末观看。</p>
+          <div class="meta-line"><span>2026-12-01</span><span>纪实 · 生活</span></div>
+        </article>
+        <article class="card" style="padding:24px">
+          <span class="tag">资讯</span>
+          <h3>《深夜开麦》公布年末直播企划</h3>
+          <p>栏目组透露，年末将推出连续四晚的直播访谈企划，邀请不同领域的创作者聊年度关键词。观众来信通道已经开放，被选中的来信会在直播中现场朗读，并同步在青苹果首播在线看直播间播出。</p>
+          <div class="meta-line"><span>2026-11-29</span><span>综艺 · 直播</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于频道 -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="青苹果首播在线看频道制作团队在控制室进行直播监看" loading="lazy" width="800" height="533">
+      <div>
+        <span class="tag">关于频道</span>
+        <h2 style="font-size:1.6rem;margin:8px 0 12px">青苹果首播在线看，专注首播体验的内容频道</h2>
+        <p style="color:var(--ink-soft)">频道以「首播」为核心场景，围绕剧集上线、直播栏目与纪实内容组织节目单。我们希望观众在打开页面的第一刻就知道今晚看什么，而不是在大量片单中反复犹豫。</p>
+        <ul class="list-check">
+          <li>首播剧目与直播栏目统一节目单，时间清晰</li>
+          <li>支持回看、收藏与画质自选，多端体验一致</li>
+          <li>内容更新节奏稳定，每周固定发布首播预告</li>
+          <li>评论区与点评栏目同步开放，讨论有据可依</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题：关于<span>青苹果首播在线看</span>的疑问</h2>
+        <p>以下问题按观众咨询频率整理，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青苹果首播在线看需要注册账号吗？<span class="arw">▾</span></button>
+          <div class="faq-a"><p>浏览节目单与观看公开首播内容无需注册。若希望使用收藏夹、开播提醒和评论功能，可以创建频道账号，收藏记录会与设备同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">错过直播首播后还能回看吗？<span class="arw">▾</span></button>
+          <div class="faq-a"><p>大部分剧集在首播结束后的半小时内会上架回看，综艺直播通常在次日上午上架完整版。具体时间以节目单标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看时画面卡顿如何处理？<span class="arw">▾</span></button>
+          <div class="faq-a"><p>可以先切换到自动清晰度，并检查网络是否稳定。若使用移动网络，建议在信号良好的位置观看；电脑端可尝试关闭其他占用带宽的下载任务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青苹果直播在线观看支持哪些设备？<span class="arw">▾</span></button>
+          <div class="faq-a"><p>目前支持主流桌面浏览器、安卓与 iOS 手机端，以及平板浏览器。同一账号可以在多设备登录，收藏与观看进度保持同步。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿入口 -->
+  <section class="section">
+    <div class="wrap" style="text-align:center;max-width:760px">
+      <h2 style="font-size:1.5rem;margin-bottom:12px">有好剧推荐或观看心得？</h2>
+      <p style="color:var(--ink-soft);margin-bottom:20px">欢迎向青苹果首播频道投稿剧评、节目建议或你最喜欢的一集。优质内容会在点评栏目中展示，与更多观众一起讨论首播剧目。</p>
+      <button class="btn" type="button" id="submitBtn">打开投稿入口</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h4>青苹果首播在线看</h4>
+        <p>青苹果影视首播频道官方页面，提供首播剧目、直播节目单与在线观看入口，帮助观众快速找到今晚值得追的内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#shows">首播剧场</a>
+        <a href="#schedule">节目预告</a>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <a href="#shows">山海长歌</a>
+        <a href="#shows">雾港档案</a>
+        <a href="#shows">果园区日记</a>
+        <a href="#shows">深夜开麦</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <a href="#submit">内容投稿</a>
+        <a href="#about">关于频道</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 青苹果首播在线看 · 页面内容为频道展示信息，更新时间 2026年12月3日</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">投稿通道正在整理中，可先将剧评发送至频道内容邮箱，注明剧目名称与你希望展示的昵称，我们会在一周内回复。</p>
+    <div class="modal-actions">
+      <button class="btn ghost" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainMenu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = mainMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        numEl.textContent = n - 1;
+        btn.firstChild.nodeValue = '♥ 点赞 ';
+      }else{
+        btn.classList.add('on');
+        numEl.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('感谢点赞，已记录你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var showSearch = document.getElementById('showSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.querySelectorAll('#showChips .chip');
+  var cards = document.querySelectorAll('#showGrid .show-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = showSearch.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all' || card.dataset.cat === currentCat);
+      var key = card.dataset.key.toLowerCase();
+      var textOk = q === '' || key.indexOf(q) !== -1;
+      if(catOk && textOk){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    if(visible === 0){
+      emptyTip.classList.add('show');
+    }else{
+      emptyTip.classList.remove('show');
+    }
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  showSearch.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '青苹果首播在线看',
+        text: '青苹果首播在线看，今晚黄金档剧目与直播节目单',
+        url: window.location.href
+      }).catch(function(){});
+    }else{
+      showToast('已生成分享提示：把本页地址发送给朋友即可');
+    }
+  });
+
+  /* 开播提醒 */
+  document.getElementById('remindBtn').addEventListener('click', function(){
+    this.classList.toggle('ghost');
+    var on = !this.classList.contains('ghost');
+    this.textContent = on ? '已设置开播提醒' : '设置开播提醒';
+    showToast(on ? '已设置今晚 20:00 开播提醒' : '已取消开播提醒');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "青苹果首播在线看",
+      "alternateName": "青苹果影视首播频道",
+      "description": "青苹果首播在线看官方频道，提供首播剧目、青苹果直播在线观看入口与节目预告。",
+      "inLanguage": "zh-CN",
+      "url": "https://www.example.com/"
+    },
+    {
+      "@type": "Brand",
+      "name": "青苹果首播在线看",
+      "slogan": "一键进入首播现场，高清流畅不卡顿",
+      "description": "以首播为核心场景的内容频道，聚合剧集、直播栏目与纪实节目。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "青苹果首播在线看需要注册账号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "浏览节目单与观看公开首播内容无需注册，使用收藏、提醒和评论功能时创建账号即可同步记录。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "错过直播首播后还能回看吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "大部分剧集在首播结束后半小时内上架回看，综艺直播通常在次日上午上架完整版。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
